@@ -1,0 +1,745 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Her Special Day - Animated Edition</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght=0,400;0,700;1,400&family=Poppins:wght@300;400;600&family=Sacramento&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <canvas id="heartCanvas"></canvas>
+
+    <audio id="bg-music" src="music.mpeg" loop></audio>
+
+    <div class="container">
+
+        <section id="screen-countdown" class="screen section-active">
+            <p class="subtitle glow-text">✨ JUNE 26, 2026 ✨</p>
+            <h1 class="main-title glow-element">The King's Day <br><span>is Coming</span></h1>
+            <p class="tagline">Udah siap belommm...</p>
+
+            <div class="countdown-wrapper">
+                <div class="time-box glow-box"><span id="days">00</span>
+                    <p>Hari</p>
+                </div>
+                <div class="time-box glow-box"><span id="hours">00</span>
+                    <p>Jam</p>
+                </div>
+                <div class="time-box glow-box"><span id="minutes">00</span>
+                    <p>Menit</p>
+                </div>
+                <div class="time-box glow-box"><span id="seconds">00</span>
+                    <p>Detik</p>
+                </div>
+            </div>
+
+            <button id="btn-open-gift" class="btn glow-btn hidden"
+                onclick="nextScreen('screen-countdown', 'screen-letter')"> SEE WHAT'S INSIDE </button>
+        </section>
+
+        <section id="screen-letter" class="screen hidden">
+            <h1 class="title-serif glow-text">Baca sampe habis biar kamu tau sesuatu..</h1>
+            <div class="letter-box glow-box">
+                <h3 id="letter-title"></h3>
+                <div id="typewriter-text"></div>
+            </div>
+            <button id="btn-to-memories" class="btn glow-btn hidden"
+                onclick="nextScreen('screen-letter', 'screen-memories')">Next</button>
+        </section>
+
+        <section id="screen-memories" class="screen hidden">
+            <h1 class="title-serif glow-text">Airell's Moments</h1>
+
+
+            <div class="gallery-grid">
+                <div class="polaroid glow-box anime-photo" style="--photo-index: 1;"><img src="foto10.jpeg"
+                        alt="Memory 1"></div>
+                <div class="polaroid glow-box anime-photo" style="--photo-index: 2;"><img src="foto2.jpeg"
+                        alt="Memory 2"></div>
+                <div class="polaroid glow-box anime-photo" style="--photo-index: 3;"><img src="foto3.jpeg"
+                        alt="Memory 4"></div>
+                <div class="polaroid glow-box anime-photo" style="--photo-index: 4;"><img src="foto4.jpeg"
+                        alt="Memory 3"></div>
+                <div class="polaroid glow-box anime-photo" style="--photo-index: 5;"><img src="foto9.jpeg"
+                        alt="Memory 5"></div>
+                <div class="polaroid glow-box anime-photo" style="--photo-index: 6;"><img src="foto6.jpeg"
+                        alt="Memory 6"></div>
+                <div class="polaroid glow-box anime-photo" style="--photo-index: 7;"><img src="foto7.jpeg"
+                        alt="Memory 7"></div>
+                <div class="polaroid glow-box anime-photo" style="--photo-index: 8;"><img src="foto8.jpeg"
+                        alt="Memory 8"></div>
+
+
+            </div>
+
+            <button class="btn glow-btn" onclick="nextScreen('screen-memories', 'screen-video')">Next</button>
+        </section>
+
+        <section id="screen-video" class="screen hidden">
+            <h1 class="title-serif glow-text">A Moment For You</h1>
+            <p class="subtitle">A special video message</p>
+
+            <div class="video-wrapper glow-box">
+                <video id="main-video" controls>
+                    <source src="video.mp4" type="video/mp4">
+                </video>
+            </div>
+
+            <button class="btn glow-btn" onclick="nextScreen('screen-video', 'screen-wishes')">Next</button>
+        </section>
+
+        <section id="screen-wishes" class="screen hidden">
+            <div class="heart h0"></div>
+
+            <div class="final-box">
+
+                <body mpa-version="9.0.21" mpa-extension-id="ibefaeehajgcpooopoegkifhgecigeeg">
+                    <div id="ui">
+                        <div class="love">
+                            <div class="love_horizontal">
+                                <div class="love_vertical">
+                                    <div class="love_word">
+                                        I Love You
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="love">
+                            <div class="love_horizontal">
+                                <div class="love_vertical">
+                                    <div class="love_word">
+                                        I Love You
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="love">
+                            <div class="love_horizontal">
+                                <div class="love_vertical">
+                                    <div class="love_word">
+                                        I Love You
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="love">
+                            <div class="love_horizontal">
+                                <div class="love_vertical">
+                                    <div class="love_word">
+                                        I Love You
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="love">
+                            <div class="love_horizontal">
+                                <div class="love_vertical">
+                                    <div class="love_word">
+                                        I Love You
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="love">
+                            <div class="love_horizontal">
+                                <div class="love_vertical">
+                                    <div class="love_word">
+                                        I Love You
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="love">
+                            <div class="love_horizontal">
+                                <div class="love_vertical">
+                                    <div class="love_word">
+                                        I Love You
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="love">
+                            <div class="love_horizontal">
+                                <div class="love_vertical">
+                                    <div class="love_word">
+                                        I Love You
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="love">
+                            <div class="love_horizontal">
+                                <div class="love_vertical">
+                                    <div class="love_word">
+                                        I Love You
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="love">
+                            <div class="love_horizontal">
+                                <div class="love_vertical">
+                                    <div class="love_word">
+                                        I Love You
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="love">
+                            <div class="love_horizontal">
+                                <div class="love_vertical">
+                                    <div class="love_word">
+                                        I Love You
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="love">
+                            <div class="love_horizontal">
+                                <div class="love_vertical">
+                                    <div class="love_word">
+                                        I Love You
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="love">
+                            <div class="love_horizontal">
+                                <div class="love_vertical">
+                                    <div class="love_word">
+                                        I Love You
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="love">
+                            <div class="love_horizontal">
+                                <div class="love_vertical">
+                                    <div class="love_word">
+                                        I Love You
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="love">
+                            <div class="love_horizontal">
+                                <div class="love_vertical">
+                                    <div class="love_word">
+                                        I Love You
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="love">
+                            <div class="love_horizontal">
+                                <div class="love_vertical">
+                                    <div class="love_word">
+                                        I Love You
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="love">
+                            <div class="love_horizontal">
+                                <div class="love_vertical">
+                                    <div class="love_word">
+                                        I Love You
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="love">
+                            <div class="love_horizontal">
+                                <div class="love_vertical">
+                                    <div class="love_word">
+                                        I Love You
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="love">
+                            <div class="love_horizontal">
+                                <div class="love_vertical">
+                                    <div class="love_word">
+                                        I Love You
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="love">
+                            <div class="love_horizontal">
+                                <div class="love_vertical">
+                                    <div class="love_word">
+                                        I Love You
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="love">
+                            <div class="love_horizontal">
+                                <div class="love_vertical">
+                                    <div class="love_word">
+                                        I Love You
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="love">
+                            <div class="love_horizontal">
+                                <div class="love_vertical">
+                                    <div class="love_word">
+                                        I Love You
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="love">
+                            <div class="love_horizontal">
+                                <div class="love_vertical">
+                                    <div class="love_word">
+                                        I Love You
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="love">
+                            <div class="love_horizontal">
+                                <div class="love_vertical">
+                                    <div class="love_word">
+                                        I Love You
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="love">
+                            <div class="love_horizontal">
+                                <div class="love_vertical">
+                                    <div class="love_word">
+                                        I Love You
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="love">
+                            <div class="love_horizontal">
+                                <div class="love_vertical">
+                                    <div class="love_word">
+                                        I Love You
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="love">
+                            <div class="love_horizontal">
+                                <div class="love_vertical">
+                                    <div class="love_word">
+                                        I Love You
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="love">
+                            <div class="love_horizontal">
+                                <div class="love_vertical">
+                                    <div class="love_word">
+                                        I Love You
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="love">
+                            <div class="love_horizontal">
+                                <div class="love_vertical">
+                                    <div class="love_word">
+                                        I Love You
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="love">
+                            <div class="love_horizontal">
+                                <div class="love_vertical">
+                                    <div class="love_word">
+                                        I Love You
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="love">
+                            <div class="love_horizontal">
+                                <div class="love_vertical">
+                                    <div class="love_word">
+                                        I Love You
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="love">
+                            <div class="love_horizontal">
+                                <div class="love_vertical">
+                                    <div class="love_word">
+                                        I Love You
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="love">
+                            <div class="love_horizontal">
+                                <div class="love_vertical">
+                                    <div class="love_word">
+                                        I Love You
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="love">
+                            <div class="love_horizontal">
+                                <div class="love_vertical">
+                                    <div class="love_word">
+                                        I Love You
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="love">
+                            <div class="love_horizontal">
+                                <div class="love_vertical">
+                                    <div class="love_word">
+                                        I Love You
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="love">
+                            <div class="love_horizontal">
+                                <div class="love_vertical">
+                                    <div class="love_word">
+                                        I Love You
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="love">
+                            <div class="love_horizontal">
+                                <div class="love_vertical">
+                                    <div class="love_word">
+                                        I Love You
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="love">
+                            <div class="love_horizontal">
+                                <div class="love_vertical">
+                                    <div class="love_word">
+                                        I Love You
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="love">
+                            <div class="love_horizontal">
+                                <div class="love_vertical">
+                                    <div class="love_word">
+                                        I Love You
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="love">
+                            <div class="love_horizontal">
+                                <div class="love_vertical">
+                                    <div class="love_word">
+                                        I Love You
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="love">
+                            <div class="love_horizontal">
+                                <div class="love_vertical">
+                                    <div class="love_word">
+                                        I Love You
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="love">
+                            <div class="love_horizontal">
+                                <div class="love_vertical">
+                                    <div class="love_word">
+                                        I Love You
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="love">
+                            <div class="love_horizontal">
+                                <div class="love_vertical">
+                                    <div class="love_word">
+                                        I Love You
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="love">
+                            <div class="love_horizontal">
+                                <div class="love_vertical">
+                                    <div class="love_word">
+                                        I Love You
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="love">
+                            <div class="love_horizontal">
+                                <div class="love_vertical">
+                                    <div class="love_word">
+                                        I Love You
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="love">
+                            <div class="love_horizontal">
+                                <div class="love_vertical">
+                                    <div class="love_word">
+                                        I Love You
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="love">
+                            <div class="love_horizontal">
+                                <div class="love_vertical">
+                                    <div class="love_word">
+                                        I Love You
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="love">
+                            <div class="love_horizontal">
+                                <div class="love_vertical">
+                                    <div class="love_word">
+                                        I Love You
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="love">
+                            <div class="love_horizontal">
+                                <div class="love_vertical">
+                                    <div class="love_word">
+                                        I Love You
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="love">
+                            <div class="love_horizontal">
+                                <div class="love_vertical">
+                                    <div class="love_word">
+                                        I Love You
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="love">
+                            <div class="love_horizontal">
+                                <div class="love_vertical">
+                                    <div class="love_word">
+                                        I Love You
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="love">
+                            <div class="love_horizontal">
+                                <div class="love_vertical">
+                                    <div class="love_word">
+                                        I Love You
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="love">
+                            <div class="love_horizontal">
+                                <div class="love_vertical">
+                                    <div class="love_word">
+                                        I Love You
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="love">
+                            <div class="love_horizontal">
+                                <div class="love_vertical">
+                                    <div class="love_word">
+                                        I Love You
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="love">
+                            <div class="love_horizontal">
+                                <div class="love_vertical">
+                                    <div class="love_word">
+                                        I Love You
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="love">
+                            <div class="love_horizontal">
+                                <div class="love_vertical">
+                                    <div class="love_word">
+                                        I Love You
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="love">
+                            <div class="love_horizontal">
+                                <div class="love_vertical">
+                                    <div class="love_word">
+                                        I Love You
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="love">
+                            <div class="love_horizontal">
+                                <div class="love_vertical">
+                                    <div class="love_word">
+                                        I Love You
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="love">
+                            <div class="love_horizontal">
+                                <div class="love_vertical">
+                                    <div class="love_word">
+                                        I Love You
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="love">
+                            <div class="love_horizontal">
+                                <div class="love_vertical">
+                                    <div class="love_word">
+                                        I Love You
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="love">
+                            <div class="love_horizontal">
+                                <div class="love_vertical">
+                                    <div class="love_word">
+                                        I Love You
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="love">
+                            <div class="love_horizontal">
+                                <div class="love_vertical">
+                                    <div class="love_word">
+                                        I Love You
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="love">
+                            <div class="love_horizontal">
+                                <div class="love_vertical">
+                                    <div class="love_word">
+                                        I Love You
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="love">
+                            <div class="love_horizontal">
+                                <div class="love_vertical">
+                                    <div class="love_word">
+                                        I Love You
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="love">
+                            <div class="love_horizontal">
+                                <div class="love_vertical">
+                                    <div class="love_word">
+                                        I Love You
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="love">
+                            <div class="love_horizontal">
+                                <div class="love_vertical">
+                                    <div class="love_word">
+                                        I Love You
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="love">
+                            <div class="love_horizontal">
+                                <div class="love_vertical">
+                                    <div class="love_word">
+                                        I Love You
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="love">
+                            <div class="love_horizontal">
+                                <div class="love_vertical">
+                                    <div class="love_word">
+                                        I Love You
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="love">
+                            <div class="love_horizontal">
+                                <div class="love_vertical">
+                                    <div class="love_word">
+                                        I Love You
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="love">
+                            <div class="love_horizontal">
+                                <div class="love_vertical">
+                                    <div class="love_word">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+            </div>
+            <DIV><button class="btn-replay wish-line" style="--line-index: 7;" onclick="replay()">Replay From
+                Start</button></DIV>
+            
+        </section>
+        
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
