@@ -120,7 +120,7 @@ animateBackground();
 // ==================================================
 // 2. LOGIKA COUNTDOWN
 // ==================================================
-const targetDate = new Date("June 2, 2026 00:00:00").getTime();
+const targetDate = new Date("June 26, 2026 00:00:00").getTime();
 
 const countdownInterval = setInterval(function() {
     const now = new Date().getTime();
@@ -160,7 +160,7 @@ Di umur yang baru ini, aku doain semoga semua hal baik selalu datang ke hidup ka
 
 Kamu harus tetap jadi orang yang kuat, baik, dan lucu kayak yang aku kenal sekarang yaa. Jangan lupa kalau aku bakal selalu ada buat kamu dalam keadaan apa pun.
 
-Mungkin aku bukan tipe orang yang sering ngomong kata-kata romantis, atau bales ucapan kamu waktu kamu bilang "love you" atau kamu tanya kangen apa ga sama aku, tapi aku udah cukupp ngerasain semua itu walaupun aku ga bilang ke kamuu.
+Mungkin aku bukan tipe orang yang sering ngomong kata-kata romantis, atau bales ucapan kamu waktu kamu bilang "i love you" atau kamu tanya kangen apa ga sama aku, tapi aku udah cukupp ngerasain semua itu walaupun aku ga bilang ke kamuu.
 
 Sorry juga ya, mungkin kadang aku buat kamu ga nyaman sama sikap aku yang tiba-tiba sering berubah, karena jyujyurr kadang aku gabut gatau mau ngapain tapi kamu lagi gaada. Tapi sebisa mungkin aku ga badmood dan paham situasinya. 
 
@@ -171,7 +171,7 @@ _Janefer Aryati_`;
 
 let titleIndex = 0;
 let letterIndex = 0;
-const speed = 1; 
+const speed = 40; 
 
 function startTypewriter() {
     const titleContainer = document.getElementById("letter-title");
