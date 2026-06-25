@@ -162,9 +162,9 @@ Kamu harus tetap jadi orang yang kuat, baik, dan lucu kayak yang aku kenal sekar
 
 Mungkin aku bukan tipe orang yang sering ngomong kata-kata romantis, atau bales ucapan kamu waktu kamu bilang "i love you" atau kamu tanya kangen apa ga sama aku, tapi aku udah cukupp ngerasain semua itu walaupun aku ga bilang ke kamuu.
 
-Sorry juga ya, mungkin kadang aku buat kamu ga nyaman sama sikap aku yang tiba-tiba sering berubah, karena jyujyurr kadang aku gabut gatau mau ngapain tapi kamu lagi gaada. Tapi sebisa mungkin aku ga badmood dan paham situasinya. 
+Sorry juga ya, mungkin kadang aku buat kamu ga nyaman sama sikap aku yang tiba-tiba sering berubah, karena jyujyurr kadang aku gabut gatau mau ngapain tapi kamu lagi gaada. Tapi sebisa mungkin aku ga badmood dan paham situasinya. DAN JUGA KURANG-KURANGIN MAEN VALOO NYAA!!. 
 
-Sekali lagi, happy birthday yaa, so proud of youu! Semoga hari ini penuh kebahagiaan dan tahun ini jadi salah satu tahun yang terbaik buat kamu karena ada aku wkwkwk walaupun kita belum ketemu. GOD BLESS YOUU🫶
+Sekali lagi, happy birthday yaa, so proud of youu! Semoga hari ini penuh kebahagiaan dan tahun ini jadi salah satu tahun yang terbaik buat kamu karena ada aku wkwkwk walaupun kita belum ketemu. GOD BLESS YOUU AND SAFE FLIGHT YAA🫶
 
 
 _Janefer Aryati_`;
